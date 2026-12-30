@@ -8,7 +8,7 @@ class Post(models.Model):
     slug = models.SlugField(unique=True, blank=True)
     excerpt = models.CharField(max_length=300)
     content = models.TextField()
-    image_url = models.URLField(blank=True)
+    image = models.ImageField(upload_to='posts/images/', blank=True, null=True)
     is_published = models.BooleanField(default=True)
     created_at = models.DateTimeField(auto_now_add=True)
 

@@ -135,8 +135,8 @@
 
         <article class="post-card">
 
-            {% if post.image_url %}
-                <img src="{{ post.image_url }}"
+            {% if post.image %}
+                <img src="{{ post.image.url }}"
                      alt="{{ post.title }}">
             {% endif %}
 
