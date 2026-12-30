@@ -1,0 +1,10 @@
+.venv/
+.venv-workers/
+venv/
+.wrangler/
+python_modules/
+node_modules/
+__pycache__/
+*.pyc
+.env
+staticfiles/

@@ -1,0 +1,17 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "bhagirath-portfolio",
+  "main": "src/index.py",
+  "compatibility_date": "2026-12-30",
+  "compatibility_flags": ["python_workers"],
+  "assets": {
+    "directory": "./staticfiles"
+  },
+  "rules": [
+    {
+      "type": "Text",
+      "globs": ["**/*.html"],
+      "fallthrough": true
+    }
+  ]
+}
